@@ -1,8 +1,4 @@
-# 🌟 Personal Portfolio – Indranil Sahu
-
-This is my **personal portfolio website**, built with **Next.js, Node.js, and TypeScript (ES Modules)**.  
-It showcases my skills, projects, and experience as a **Full-Stack Developer**.
-
+# 🌟 Indranil Sahu
 ---
 
 ## 👨‍💻 About Me
