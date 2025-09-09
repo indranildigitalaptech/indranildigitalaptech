@@ -11,7 +11,7 @@ Hi, I'm **Indranil Sahu**, a passionate **Full-Stack Developer** specializing in
 
 - 🚀 **Frontend:** Next.js, React, Tailwind CSS, TypeScript  
 - ⚡ **Backend:** Node.js, Express, REST APIs  
-- 🗄 **Databases:** PostgreSQL, MySQL, MongoDB, Prisma ORM  
+- 🗄 **Databases:**  MySQL, MongoDB  
 - 🔐 **Authentication:** NextAuth.js, JWT  
 - 🛡 **Best Practices:** TypeScript, ESLint, Prettier, Modular Architecture  
 
@@ -33,7 +33,7 @@ Hi, I'm **Indranil Sahu**, a passionate **Full-Stack Developer** specializing in
 - **Frontend:** Next.js, React, Tailwind CSS  
 - **Backend:** Node.js, Express  
 - **Language:** TypeScript (ES Modules)  
-- **Database (optional):** PostgreSQL / MySQL / MongoDB  
+- **Database (optional):** MySQL / MongoDB  
 - **Tools:** ESLint, Prettier, GitHub Actions (CI/CD)  
 
 ---
